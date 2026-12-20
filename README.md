@@ -35,31 +35,28 @@ par ex. `http://192.168.1.23:5173`.
 > En réseau local (http), le service worker peut ne pas s'activer : l'installation « pour de bon »
 > se fait après mise en ligne (étape 3) en **https**.
 
-## 3. Mettre en ligne gratuitement (installation définitive)
+## 3. Mise en ligne — GitHub Pages (déjà en place)
 
+L'app est publiée sur **GitHub Pages**, comme `hair-wash-tracker` :
+
+- Dépôt : https://github.com/yacineboudour67-art/muscu-pwa
+- Site : **https://yacineboudour67-art.github.io/muscu-pwa/**
+
+Un workflow GitHub Actions ([.github/workflows/deploy.yml](.github/workflows/deploy.yml))
+**reconstruit et republie automatiquement à chaque `git push`** sur `main`. Pas besoin de lancer
+`npm run build` à la main.
+
+Pour publier une modif :
 ```bash
-npm run build      # génère le dossier dist/
+export PATH="/opt/homebrew/bin:$PATH"
+cd ~/muscu-pwa
+git add -A && git commit -m "ma modif"
+git push
 ```
+Attendre ~1 min (onglet **Actions** du dépôt), puis recharger le site.
 
-### Option A — Netlify (glisser-déposer, le plus simple)
-1. Va sur https://app.netlify.com/drop
-2. Glisse le dossier **`dist/`**.
-3. Tu obtiens une URL `https://…netlify.app` → ouvre-la sur le téléphone → « Ajouter à l'écran d'accueil ».
-
-### Option B — Vercel
-```bash
-npm i -g vercel
-vercel        # puis: vercel --prod
-```
-Framework détecté : Vite. Build command `npm run build`, output `dist`.
-
-### Option C — Netlify CLI
-```bash
-npm i -g netlify-cli
-netlify deploy --dir=dist --prod
-```
-
-Une fois en https, l'app est **installable** et **utilisable hors-ligne**.
+> Le site est en **https** → l'app est **installable** (« Ajouter à l'écran d'accueil ») et
+> **utilisable hors-ligne**. Les données restent sur le téléphone.
 
 ---
 
