@@ -1,0 +1,648 @@
+{
+  "meta": {
+    "source": "Programme_musculation_Yacine.xlsx",
+    "titre": "Programme musculation Yacine",
+    "nbSemaines": 10,
+    "seuilDouleurGenou": 3,
+    "legendeGenou": "0-2 = on continue · 3-4 = baisser charge/amplitude · 5+ = stop et kiné · dérobement/gonflement = stop et chirurgien",
+    "couleurs": {
+      "semaine": "#E8821E",
+      "entete": "#2F5496"
+    }
+  },
+  "semaines": [
+    {
+      "numero": 1,
+      "titre": "Semaine 1",
+      "note": "Transition : RIR 3 partout, prise en main"
+    },
+    {
+      "numero": 2,
+      "titre": "Semaine 2",
+      "note": "Transition : RIR 3 partout"
+    },
+    {
+      "numero": 3,
+      "titre": "Semaine 3",
+      "note": "Progression : RIR du tableau"
+    },
+    {
+      "numero": 4,
+      "titre": "Semaine 4",
+      "note": "Progression"
+    },
+    {
+      "numero": 5,
+      "titre": "Semaine 5",
+      "note": "Progression"
+    },
+    {
+      "numero": 6,
+      "titre": "Semaine 6",
+      "note": "Progression"
+    },
+    {
+      "numero": 7,
+      "titre": "Semaine 7",
+      "note": "Allègement : mêmes charges, 1 série de moins"
+    },
+    {
+      "numero": 8,
+      "titre": "Semaine 8",
+      "note": "Progression"
+    },
+    {
+      "numero": 9,
+      "titre": "Semaine 9",
+      "note": "Progression"
+    },
+    {
+      "numero": 10,
+      "titre": "Semaine 10",
+      "note": "Maintien si opération proche : RIR 2-3"
+    }
+  ],
+  "seances": [
+    {
+      "id": "upper1",
+      "cle": "Upper 1",
+      "titre": "Upper 1",
+      "echauffement": [
+        {
+          "nom": "ergomètre à bras",
+          "series": "1",
+          "reps": "4\"",
+          "charge": "X",
+          "remarque": "rythme tranquille"
+        },
+        {
+          "nom": "coiffe rotateur",
+          "series": "1",
+          "reps": "15 à 20 par mouvement",
+          "charge": "élastique léger",
+          "remarque": ""
+        },
+        {
+          "nom": "montée en charge exercice 1",
+          "series": "2",
+          "reps": "10 puis 5",
+          "charge": "50% puis 70%",
+          "remarque": ""
+        }
+      ],
+      "exercices": [
+        {
+          "num": 1,
+          "position": "Exercice 1",
+          "nom": "bench barre",
+          "mouvement": "bench barre",
+          "series": "3",
+          "reps": "6 à 10",
+          "rir": "2",
+          "chargeDepart": "40kg",
+          "repos": "2' ou plus",
+          "consignes": "omoplates serrées",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 2,
+          "position": "Exercice 2",
+          "nom": "rowing assis poulie neutre",
+          "mouvement": "rowing assis poulie neutre",
+          "series": "3",
+          "reps": "8 à 12",
+          "rir": "2",
+          "chargeDepart": "",
+          "repos": "2' ou plus",
+          "consignes": "alt. : rowing machine unilatéral 80",
+          "alternative": "rowing machine unilatéral 80",
+          "superset": false
+        },
+        {
+          "num": 3,
+          "position": "Exercice 3",
+          "nom": "développé incliné haltères",
+          "mouvement": "développé incliné haltères",
+          "series": "3",
+          "reps": "8 à 12",
+          "rir": "2",
+          "chargeDepart": "14-16kg",
+          "repos": "2' ou plus",
+          "consignes": "banc à 30°",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 4,
+          "position": "Exercice 4",
+          "nom": "tirage vertical large",
+          "mouvement": "tirage vertical large",
+          "series": "3",
+          "reps": "8 à 12",
+          "rir": "1-2",
+          "chargeDepart": "45kg",
+          "repos": "2' ou plus",
+          "consignes": "boudin au-dessus des genoux",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 5,
+          "position": "Exercice 5",
+          "nom": "élévations latérales",
+          "mouvement": "élévations latérales",
+          "series": "3",
+          "reps": "12 à 20",
+          "rir": "1",
+          "chargeDepart": "",
+          "repos": "1'30 ou plus",
+          "consignes": "sans élan",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 6,
+          "position": "Exercice 6",
+          "nom": "curl incliné haltères",
+          "mouvement": "curl incliné haltères",
+          "series": "3",
+          "reps": "10 à 15",
+          "rir": "1",
+          "chargeDepart": "",
+          "repos": "1'30 ou plus",
+          "consignes": "descente 2-3 sec",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 6,
+          "position": "",
+          "nom": "extension triceps corde",
+          "mouvement": "extension triceps corde",
+          "series": "",
+          "reps": "10 à 15",
+          "rir": "1",
+          "chargeDepart": "",
+          "repos": "",
+          "consignes": "coudes collés",
+          "alternative": null,
+          "superset": true
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "cle": "Lower",
+      "titre": "Lower (adapté genou – à valider kiné/chirurgien)",
+      "echauffement": [
+        {
+          "nom": "ergomètre à bras",
+          "series": "1",
+          "reps": "4\"",
+          "charge": "X",
+          "remarque": "pas de jogging"
+        },
+        {
+          "nom": "pont fessier",
+          "series": "2",
+          "reps": "12",
+          "charge": "PDC",
+          "remarque": "activation"
+        },
+        {
+          "nom": "clamshell élastique",
+          "series": "2",
+          "reps": "15 par côté",
+          "charge": "élastique",
+          "remarque": "activation"
+        }
+      ],
+      "exercices": [
+        {
+          "num": 1,
+          "position": "Exercice 1",
+          "nom": "hip thrust machine",
+          "mouvement": "hip thrust machine",
+          "series": "3",
+          "reps": "10 à 15",
+          "rir": "2-3",
+          "chargeDepart": "",
+          "repos": "2' ou plus",
+          "consignes": "pieds loin des fesses",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 2,
+          "position": "Exercice 2",
+          "nom": "soulevé de terre roumain haltères",
+          "mouvement": "soulevé de terre roumain haltères",
+          "series": "3",
+          "reps": "8 à 12",
+          "rir": "3",
+          "chargeDepart": "",
+          "repos": "2' ou plus",
+          "consignes": "genoux fixes, dos plat",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 3,
+          "position": "Exercice 3",
+          "nom": "leg curl allongé",
+          "mouvement": "leg curl allongé",
+          "series": "3",
+          "reps": "10 à 15",
+          "rir": "2-3",
+          "chargeDepart": "30-35kg",
+          "repos": "1'30 ou plus",
+          "consignes": "pas de flexion max, plus d'échec",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 4,
+          "position": "Exercice 4",
+          "nom": "abducteurs machine",
+          "mouvement": "abducteurs machine",
+          "series": "3",
+          "reps": "12 à 20",
+          "rir": "2",
+          "chargeDepart": "",
+          "repos": "1'30 ou plus",
+          "consignes": "lent, sans à-coups",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 5,
+          "position": "Exercice 5",
+          "nom": "mollet machine assis",
+          "mouvement": "mollet machine assis",
+          "series": "3",
+          "reps": "10 à 15",
+          "rir": "1-2",
+          "chargeDepart": "40kg",
+          "repos": "1'30 ou plus",
+          "consignes": "pause 2sec en bas",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 6,
+          "position": "Exercice 6",
+          "nom": "pallof press",
+          "mouvement": "pallof press",
+          "series": "3",
+          "reps": "10 par côté",
+          "rir": "2",
+          "chargeDepart": "",
+          "repos": "1'",
+          "consignes": "debout 2 jambes",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 7,
+          "position": "Exercice 7",
+          "nom": "gainage latéral",
+          "mouvement": "gainage latéral",
+          "series": "2",
+          "reps": "20 à 40sec",
+          "rir": "",
+          "chargeDepart": "PDC",
+          "repos": "1'",
+          "consignes": "sur avant-bras et pieds",
+          "alternative": null,
+          "superset": false
+        }
+      ]
+    },
+    {
+      "id": "upper2",
+      "cle": "Upper 2",
+      "titre": "Upper 2",
+      "echauffement": [
+        {
+          "nom": "ergomètre à bras",
+          "series": "1",
+          "reps": "4\"",
+          "charge": "X",
+          "remarque": "rythme tranquille"
+        },
+        {
+          "nom": "coiffe rotateur",
+          "series": "1",
+          "reps": "15 à 20 par mouvement",
+          "charge": "élastique léger",
+          "remarque": ""
+        },
+        {
+          "nom": "traction scapulaire",
+          "series": "1",
+          "reps": "8 à 10",
+          "charge": "PDC",
+          "remarque": ""
+        }
+      ],
+      "exercices": [
+        {
+          "num": 1,
+          "position": "Exercice 1",
+          "nom": "tirage vertical neutre / traction",
+          "mouvement": "tirage vertical neutre / traction",
+          "series": "3",
+          "reps": "6 à 10",
+          "rir": "2",
+          "chargeDepart": "50kg / PDC",
+          "repos": "2' ou plus",
+          "consignes": "pas de machine assistée à genoux",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 2,
+          "position": "Exercice 2",
+          "nom": "strict press",
+          "mouvement": "strict press",
+          "series": "3",
+          "reps": "6 à 10",
+          "rir": "2",
+          "chargeDepart": "27,5kg",
+          "repos": "2' ou plus",
+          "consignes": "ou haltères assis 10-12kg",
+          "alternative": "haltères assis 10-12kg",
+          "superset": false
+        },
+        {
+          "num": 3,
+          "position": "Exercice 3",
+          "nom": "rowing poitrine appuyée",
+          "mouvement": "rowing poitrine appuyée",
+          "series": "3",
+          "reps": "8 à 12",
+          "rir": "2",
+          "chargeDepart": "80",
+          "repos": "2' ou plus",
+          "consignes": "pas de genou sur le banc",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 4,
+          "position": "Exercice 4",
+          "nom": "développé machine",
+          "mouvement": "développé machine",
+          "series": "2",
+          "reps": "8 à 12",
+          "rir": "1-2",
+          "chargeDepart": "",
+          "repos": "2' ou plus",
+          "consignes": "",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 4,
+          "position": "",
+          "nom": "écarté poulie",
+          "mouvement": "écarté poulie",
+          "series": "2",
+          "reps": "12 à 15",
+          "rir": "1",
+          "chargeDepart": "",
+          "repos": "1'30 ou plus",
+          "consignes": "poids sur les 2 jambes",
+          "alternative": null,
+          "superset": true
+        },
+        {
+          "num": 5,
+          "position": "Exercice 5",
+          "nom": "face pull",
+          "mouvement": "face pull",
+          "series": "3",
+          "reps": "12 à 15",
+          "rir": "1-2",
+          "chargeDepart": "",
+          "repos": "1'30 ou plus",
+          "consignes": "superset sans repos",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 5,
+          "position": "",
+          "nom": "élévations latérales",
+          "mouvement": "élévations latérales",
+          "series": "",
+          "reps": "12 à 20",
+          "rir": "1",
+          "chargeDepart": "",
+          "repos": "",
+          "consignes": "",
+          "alternative": null,
+          "superset": true
+        },
+        {
+          "num": 6,
+          "position": "Exercice 6",
+          "nom": "curl marteau",
+          "mouvement": "curl marteau",
+          "series": "3",
+          "reps": "10 à 12",
+          "rir": "1",
+          "chargeDepart": "",
+          "repos": "1'30 ou plus",
+          "consignes": "",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 6,
+          "position": "",
+          "nom": "extension triceps au-dessus tête",
+          "mouvement": "extension triceps au-dessus tête",
+          "series": "",
+          "reps": "10 à 15",
+          "rir": "1",
+          "chargeDepart": "",
+          "repos": "",
+          "consignes": "dos à la poulie",
+          "alternative": null,
+          "superset": true
+        }
+      ]
+    },
+    {
+      "id": "complémentaire",
+      "cle": "Complémentaire",
+      "titre": "Complémentaire (option 4 séances)",
+      "echauffement": [
+        {
+          "nom": "ergomètre à bras",
+          "series": "1",
+          "reps": "4\"",
+          "charge": "X",
+          "remarque": ""
+        },
+        {
+          "nom": "coiffe rotateur",
+          "series": "1",
+          "reps": "15 à 20 par mouvement",
+          "charge": "élastique léger",
+          "remarque": ""
+        }
+      ],
+      "exercices": [
+        {
+          "num": 1,
+          "position": "Exercice 1",
+          "nom": "pec deck",
+          "mouvement": "pec deck",
+          "series": "3",
+          "reps": "10 à 15",
+          "rir": "1",
+          "chargeDepart": "41kg",
+          "repos": "1'30 ou plus",
+          "consignes": "",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 2,
+          "position": "Exercice 2",
+          "nom": "élévations latérales poulie",
+          "mouvement": "élévations latérales poulie",
+          "series": "3",
+          "reps": "12 à 20",
+          "rir": "1",
+          "chargeDepart": "",
+          "repos": "1'30",
+          "consignes": "",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 3,
+          "position": "Exercice 3",
+          "nom": "reverse pec deck",
+          "mouvement": "reverse pec deck",
+          "series": "3",
+          "reps": "12 à 20",
+          "rir": "1",
+          "chargeDepart": "",
+          "repos": "1'30",
+          "consignes": "",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 4,
+          "position": "Exercice 4",
+          "nom": "curl poulie",
+          "mouvement": "curl poulie",
+          "series": "3",
+          "reps": "10 à 15",
+          "rir": "1",
+          "chargeDepart": "",
+          "repos": "1'30",
+          "consignes": "superset",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 4,
+          "position": "",
+          "nom": "extension triceps barre",
+          "mouvement": "extension triceps barre",
+          "series": "",
+          "reps": "10 à 15",
+          "rir": "1",
+          "chargeDepart": "",
+          "repos": "",
+          "consignes": "",
+          "alternative": null,
+          "superset": true
+        },
+        {
+          "num": 5,
+          "position": "Exercice 5",
+          "nom": "crunch machine assis",
+          "mouvement": "crunch machine assis",
+          "series": "2",
+          "reps": "10 à 15",
+          "rir": "1-2",
+          "chargeDepart": "",
+          "repos": "1'",
+          "consignes": "pas de crunch à genoux",
+          "alternative": null,
+          "superset": false
+        },
+        {
+          "num": 5,
+          "position": "",
+          "nom": "relevé de jambes allongé",
+          "mouvement": "relevé de jambes allongé",
+          "series": "2",
+          "reps": "10 à 15",
+          "rir": "2",
+          "chargeDepart": "PDC",
+          "repos": "1'",
+          "consignes": "bas du dos collé",
+          "alternative": null,
+          "superset": true
+        }
+      ]
+    }
+  ],
+  "volumeHebdomadaire": {
+    "Ceinture abdo": "9",
+    "Pectoraux": "13",
+    "Epaules": "18",
+    "Triceps": "9",
+    "Dos-Trapèzes": "12",
+    "Biceps": "9",
+    "Fessiers": "9",
+    "Ischios": "6",
+    "Mollets": "3",
+    "Quadris": "0 (attente avis médical)"
+  },
+  "planAlimentaire": {
+    "phase": "Phase 1 : sèche modérée",
+    "objectifs": {
+      "Calories": "2 100 à 2 300 kcal / jour (≈ -400 kcal), ajuster selon le poids",
+      "Protéines": "160 à 175 g / jour, sur 3-4 repas",
+      "Perte visée": "0,4 à 0,6 kg / semaine",
+      "Pas": "7 000 à 8 000 / jour si le genou le tolère",
+      "Eau": "2,5 à 3 L / jour",
+      "Sommeil": "7 à 9 h",
+      "Ajustement": "Perte > 0,75 kg/sem : +200 kcal · rien en 3 sem (poids et taille) : -200 kcal",
+      "Après opération": "Déficit réduit à ~200 kcal les premières semaines, protéines hautes"
+    },
+    "suiviColonnes": [
+      "Semaine",
+      "Poids matin 1",
+      "Poids matin 2",
+      "Poids matin 3",
+      "Poids moyen",
+      "Variation (kg)",
+      "Tour de taille (cm)",
+      "Kcal moy. / jour",
+      "Protéines moy. (g) / Remarque"
+    ],
+    "suiviSemaines": [
+      "Semaine 1",
+      "Semaine 2",
+      "Semaine 3",
+      "Semaine 4",
+      "Semaine 5",
+      "Semaine 6",
+      "Semaine 7",
+      "Semaine 8",
+      "Semaine 9",
+      "Semaine 10"
+    ]
+  }
+}
