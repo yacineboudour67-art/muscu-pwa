@@ -70,6 +70,17 @@ export async function flushOutbox(): Promise<{ sent: number; left: number }> {
   return { sent, left: await db.outbox.count() }
 }
 
+// Re-queue every not-yet-synced row (backfill history to Sheets), then flush.
+export async function resyncAll(): Promise<{ sent: number; left: number }> {
+  const sets = await db.sets.where('synced').equals(0).toArray()
+  for (const r of sets) await enqueue('set', r)
+  const body = await db.body.where('synced').equals(0).toArray()
+  for (const r of body) await enqueue('body', r)
+  const seances = await db.seanceLogs.where('synced').equals(0).toArray()
+  for (const r of seances) await enqueue('seance', r)
+  return flushOutbox()
+}
+
 // Fetch the program JSON from the sheet (optional, to refresh from Sheets).
 export async function fetchProgrammeFromSheet(): Promise<any | null> {
   const url = await getScriptUrl()

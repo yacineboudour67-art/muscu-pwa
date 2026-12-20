@@ -3,7 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { db, getSetting, setSetting } from '../db'
 import { programme } from '../programme'
 import { exportCSV, exportXLSX } from '../lib/export'
-import { flushOutbox, testConnection } from '../lib/sync'
+import { flushOutbox, resyncAll, testConnection } from '../lib/sync'
 import { Button, Card, Pill, SectionTitle } from '../components/ui'
 
 export default function Settings() {
@@ -38,6 +38,18 @@ export default function Settings() {
     setStatus('Envoi…')
     const r = await flushOutbox()
     setStatus(`Envoyé ${r.sent}, reste ${r.left} en attente.`)
+  }
+
+  async function resync() {
+    const u = url.trim()
+    if (!u) {
+      setStatus('Renseigne d’abord l’URL du script.')
+      return
+    }
+    await setSetting('scriptUrl', u)
+    setStatus('Envoi de tout l’historique…')
+    const r = await resyncAll()
+    setStatus(`Envoyé ${r.sent} ligne(s), reste ${r.left} en attente.`)
   }
 
   async function reset() {
@@ -95,6 +107,9 @@ export default function Settings() {
           </div>
           <Button variant="ghost" onClick={flush} disabled={!pending}>
             Forcer l'envoi
+          </Button>
+          <Button variant="primary" onClick={resync}>
+            ⬆ Tout (ré)envoyer vers Sheets
           </Button>
           {status && <p className="text-sm text-center text-txt">{status}</p>}
         </Card>
